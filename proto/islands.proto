@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package render.v1;
+
+message RenderContext {
+  string route = 1;
+  string locale = 2;
+  string brand = 3;
+  repeated string segments = 4;
+  string traceparent = 5;
+}
+
+message IslandDescriptor {
+  string island_id = 1;
+  string component = 2;
+  IslandStrategy strategy = 3;
+  HydrationStrategy hydration = 4;
+  string props_json = 5;
+}
+
+message IslandRenderRequest {
+  IslandDescriptor island = 1;
+  RenderContext context = 2;
+}
+
+message IslandRenderResponse {
+  string island_id = 1;
+  string html = 2;
+  CachePolicy cache_policy = 3;
+  repeated string diagnostics = 4;
+}
+
+message CachePolicy {
+  int32 ttl_seconds = 1;
+  bool private = 2;
+  repeated string vary_by = 3;
+}
+
+enum IslandStrategy {
+  ISLAND_STRATEGY_UNSPECIFIED = 0;
+  ISLAND_STRATEGY_SERVER = 1;
+  ISLAND_STRATEGY_CLIENT = 2;
+  ISLAND_STRATEGY_HYDRATED = 3;
+}
+
+enum HydrationStrategy {
+  HYDRATION_STRATEGY_UNSPECIFIED = 0;
+  HYDRATION_STRATEGY_NONE = 1;
+  HYDRATION_STRATEGY_LOAD = 2;
+  HYDRATION_STRATEGY_IDLE = 3;
+  HYDRATION_STRATEGY_VISIBLE = 4;
+}

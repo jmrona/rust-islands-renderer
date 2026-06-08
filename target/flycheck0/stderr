@@ -1,0 +1,51 @@
+   0.064059250s  INFO prepare_target{force=false package_id=html-splicer v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/html-splicer) target="html_splicer"}: cargo::core::compiler::fingerprint: fingerprint error for html-splicer v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/html-splicer)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("html_splicer", ["cdylib", "rlib"], "/Users/jose.romero/Development/render-pod-astro-mvp/html-splicer/src/lib.rs", Edition2021) }
+   0.064091709s  INFO prepare_target{force=false package_id=html-splicer v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/html-splicer) target="html_splicer"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/jose.romero/Development/render-pod-astro-mvp/target/debug/.fingerprint/html-splicer-760c0a3ebb696ba4/test-lib-html_splicer`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::backtrace::Backtrace>::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.099683500s  INFO prepare_target{force=false package_id=render-pod v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/render-pod) target="render-pod"}: cargo::core::compiler::fingerprint: fingerprint error for render-pod v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/render-pod)/Check { test: true }/TargetInner { name: "render-pod", doc: true, ..: with_path("/Users/jose.romero/Development/render-pod-astro-mvp/render-pod/src/main.rs", Edition2021) }
+   0.099694959s  INFO prepare_target{force=false package_id=render-pod v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/render-pod) target="render-pod"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/jose.romero/Development/render-pod-astro-mvp/target/debug/.fingerprint/render-pod-f057e98b7898d1e9/test-bin-render-pod`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::backtrace::Backtrace>::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+    Checking html-splicer v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/html-splicer)
+    Checking render-pod v0.1.0 (/Users/jose.romero/Development/render-pod-astro-mvp/render-pod)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.50s
