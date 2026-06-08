@@ -1,4 +1,4 @@
-# Render Pod + Astro Islands MVP
+# Render Islands MVP
 
 Standalone MVP for the compute-area workflow, now with Astro, Qwik, Preact, and Remix renderer comparison:
 
